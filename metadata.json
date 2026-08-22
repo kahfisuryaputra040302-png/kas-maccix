@@ -1,0 +1,6 @@
+{
+  "name": "KasKita - Transparansi Kas Komunitas",
+  "description": "Aplikasi pengelolaan uang kas komunitas, laporan keuangan transparan, pembayaran QRIS/Bank, absen kopdar bulanan, dan simpan bukti bayar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
